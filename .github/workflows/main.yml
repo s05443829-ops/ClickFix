@@ -1,3 +1,4 @@
+
 name: Build ClickFix Android
 
 on:
@@ -11,7 +12,6 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v7
 
@@ -27,3 +27,4 @@ jobs:
         with:
           name: ClickFix-Android64
           path: ${{ steps.build.outputs.build-output }}
+          
