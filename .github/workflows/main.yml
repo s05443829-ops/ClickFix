@@ -1,4 +1,5 @@
 
+
 name: Build ClickFix Android
 
 on:
@@ -12,8 +13,15 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v7
+
+      - name: Check project files
+        run: |
+          pwd
+          find . -maxdepth 4 -name mod.json -print
+          cat mod.json
 
       - name: Build Geode Mod
         id: build
